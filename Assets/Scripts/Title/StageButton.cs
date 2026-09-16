@@ -1,0 +1,77 @@
+using DG.Tweening;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+
+public class StageButton : MonoBehaviour, IPointerClickHandler,IPointerEnterHandler, IPointerExitHandler
+{
+    [SerializeField] TitleUIManager titleUIManager;
+
+    [SerializeField] string sceneName;
+
+    [SerializeField] Sprite stageSprite; 
+
+    [Header("ボタンクリック時のアニメーション")]
+    [SerializeField] float scaleMultiplier;
+    [SerializeField] float punchDuration;
+    [SerializeField] int vibrato;
+    [SerializeField] float elasticity;
+
+    [Header("ホバー時のアニメーション")]
+    [SerializeField] Image arrowImage;
+    [SerializeField] float endPos = 95;
+    [SerializeField] float moveDuration;
+
+    Tween buttonTween;
+    RectTransform rect;
+    LoadManager loadManager;
+    bool hasClick = false;
+
+    AudioManager audioManager;
+
+    void Start()
+    {
+        audioManager = AudioManager.audioInstance;
+        loadManager = LoadManager.loadInstance;
+
+        rect = GetComponent<RectTransform>();
+
+        arrowImage.enabled = false;
+    }
+
+
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        if (hasClick) return;
+        
+        audioManager.PlaySE(SeType.Button);
+    
+        hasClick = true;
+
+        loadManager.FadeOutSceneChange(sceneName);
+
+        buttonTween?.Kill();
+
+        transform.localScale = Vector3.one;
+
+        buttonTween = transform.DOPunchScale(Vector3.one * scaleMultiplier, punchDuration, vibrato, elasticity)
+            .SetEase(Ease.OutQuad)
+            .SetLink(gameObject);
+    }
+
+    public void OnPointerEnter(PointerEventData eventData)
+    {
+        arrowImage.enabled = true;
+
+        titleUIManager.ShowStageImage(stageSprite);
+
+        rect.DOAnchorPosX(endPos, moveDuration).SetEase(Ease.OutCirc).SetLink(gameObject);
+    }
+
+    public void OnPointerExit(PointerEventData eventData)
+    {
+        arrowImage.enabled = false;
+
+        rect.DOAnchorPosX(0, moveDuration).SetEase(Ease.OutCirc).SetLink(gameObject);
+    }
+}

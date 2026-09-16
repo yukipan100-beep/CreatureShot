@@ -1,0 +1,1059 @@
+fileFormatVersion: 2
+guid: 3904ba42ad65c5d4abca49d7d46f5a49
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Dreadbear--Jumpscare (1)
+      takeName: Dreadbear--Jumpscare
+      internalID: -3542820366416471537
+      firstFrame: 0
+      lastFrame: 449
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--ChargePose
+      takeName: Dreadbear--ChargePose
+      internalID: -1471427319410406135
+      firstFrame: 0
+      lastFrame: 35
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--CPU_Lurch
+      takeName: Dreadbear--CPU_Lurch
+      internalID: 2100845690936893847
+      firstFrame: 0
+      lastFrame: 35
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--CPU_Revive
+      takeName: Dreadbear--CPU_Revive
+      internalID: -3453302707994897574
+      firstFrame: 0
+      lastFrame: 60
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--CPU_Shutdown
+      takeName: Dreadbear--CPU_Shutdown
+      internalID: 1333373084362718566
+      firstFrame: 0
+      lastFrame: 60
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--CPU_ShutdownFinalPose
+      takeName: Dreadbear--CPU_ShutdownFinalPose
+      internalID: 640138616910498762
+      firstFrame: 0
+      lastFrame: 60
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--Decloaked
+      takeName: Dreadbear--Decloaked
+      internalID: -1913557873576975653
+      firstFrame: 0
+      lastFrame: 60
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--Glimpse
+      takeName: Dreadbear--Glimpse
+      internalID: 5789839878143150320
+      firstFrame: 0
+      lastFrame: 60
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--Glimpse(1)
+      takeName: Dreadbear--Glimpse(1)
+      internalID: -5245490608994501394
+      firstFrame: 0
+      lastFrame: 60
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--Glimpse(2)
+      takeName: Dreadbear--Glimpse(2)
+      internalID: -1410313526436792057
+      firstFrame: 0
+      lastFrame: 60
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--Haywire
+      takeName: Dreadbear--Haywire
+      internalID: -8873785446181410758
+      firstFrame: 0
+      lastFrame: 300
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--Idle_Flicker
+      takeName: Dreadbear--Idle_Flicker
+      internalID: -6186371727958587557
+      firstFrame: 0
+      lastFrame: 449
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--Jumpscare
+      takeName: Dreadbear--Jumpscare
+      internalID: -1969329365259463510
+      firstFrame: 0
+      lastFrame: 449
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--JumpscareFinalPose
+      takeName: Dreadbear--JumpscareFinalPose
+      internalID: -431550416959545242
+      firstFrame: 0
+      lastFrame: 449
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--PlushtrapLife
+      takeName: Dreadbear--PlushtrapLife
+      internalID: -4178038446239752892
+      firstFrame: 0
+      lastFrame: 449
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--Pose
+      takeName: Dreadbear--Pose
+      internalID: -1266986989208165051
+      firstFrame: 0
+      lastFrame: 449
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--Shutdown
+      takeName: Dreadbear--Shutdown
+      internalID: -8599635067040776304
+      firstFrame: 0
+      lastFrame: 449
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Dreadbear--ShutdownFinalPose
+      takeName: Dreadbear--ShutdownFinalPose
+      internalID: 4957802304995556420
+      firstFrame: 0
+      lastFrame: 449
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Franken(Clone)
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dreadbear
+      parentName: Franken(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Body_Geo
+      parentName: Dreadbear
+      position: {x: -0, y: 0, z: -0.0009230931}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Transform_Bn
+      parentName: Dreadbear
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7069847, y: 0, z: -0, w: 0.70722884}
+      scale: {x: 1.77, y: 1.77, z: 1.77}
+    - name: Root_Bn
+      parentName: Transform_Bn
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.7069847, y: -0, z: -0, w: 0.70722884}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Plane_Bn
+      parentName: Root_Bn
+      position: {x: -0, y: 0, z: -0.01}
+      rotation: {x: 6.1232336e-17, y: 1, z: -6.1232336e-17, w: -0.000000043711392}
+      scale: {x: 1, y: 0, z: 1}
+    - name: EyePlane
+      parentName: Root_Bn
+      position: {x: -0, y: 0, z: -0.01}
+      rotation: {x: -6.123234e-17, y: 1, z: -6.123234e-17, w: 3.7493994e-33}
+      scale: {x: 1, y: 1, z: 1}
+    - name: AudioEmitter
+      parentName: Root_Bn
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -6.123234e-17, y: 1, z: 6.123234e-17, w: -3.7493994e-33}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Pelvis_Bn
+      parentName: Root_Bn
+      position: {x: 0.000003112932, y: 0.008553415, z: -0.00082790985}
+      rotation: {x: 0.7071069, y: 0.00000013767874, z: 0.00000013767874, w: 0.7071067}
+      scale: {x: 0.99999976, y: 0.99999976, z: 0.99999976}
+    - name: Hip_Bn
+      parentName: Pelvis_Bn
+      position: {x: 1.7991605e-13, y: 3.7220275e-11, z: 1.6884984e-10}
+      rotation: {x: 0.70710677, y: -0.00000022977206, z: 0.00000014745405, w: 0.7071068}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000004}
+    - name: L_Leg_01_Bn
+      parentName: Hip_Bn
+      position: {x: -0.0010163982, y: 0.00037478723, z: -0.00009830443}
+      rotation: {x: 0.000000081071846, y: 0.99997437, z: -0.007160634, w: -0.000000058789695}
+      scale: {x: 1.0000004, y: 0.9999993, z: 1.0000001}
+    - name: L_Leg_02_Bn
+      parentName: L_Leg_01_Bn
+      position: {x: 3.352761e-10, y: 0.0036604095, z: -3.352761e-10}
+      rotation: {x: -0.008850462, y: 0.00000006982822, z: -0.0000000040200447, w: 0.9999609}
+      scale: {x: 1, y: 0.9999995, z: 0.99999994}
+    - name: R_Leg_01_Bn
+      parentName: Hip_Bn
+      position: {x: 0.001016398, y: 0.00037478656, z: -0.00009830469}
+      rotation: {x: 0.000000083254584, y: 0.99997437, z: -0.007160634, w: -0.000000058805334}
+      scale: {x: 1, y: 0.9999991, z: 0.9999998}
+    - name: R_Leg_02_Bn
+      parentName: R_Leg_01_Bn
+      position: {x: -1.11758706e-10, y: 0.00366041, z: -2.2351741e-10}
+      rotation: {x: -0.00885058, y: -0.000000116509085, z: -0.000000016825183, w: 0.99996084}
+      scale: {x: 1.0000006, y: 1.0000002, z: 0.99999994}
+    - name: Spine_Bn
+      parentName: Pelvis_Bn
+      position: {x: 0.0000040472855, y: -7.458085e-11, z: -0.000036229343}
+      rotation: {x: -0.70878774, y: 0.0007090476, z: -0.00006866187, w: 0.70542145}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000002}
+    - name: Spine_Lightning
+      parentName: Spine_Bn
+      position: {x: -0, y: 0.00245, z: 0.000010000001}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 0.68665904, y: 0.7667693, z: 0.59510446}
+    - name: Lightning
+      parentName: Spine_Lightning
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Neck_Bn
+      parentName: Spine_Bn
+      position: {x: -3.4924596e-12, y: 0.0044541755, z: 1.4517354e-10}
+      rotation: {x: 0.0023801029, y: -0.00054992456, z: -0.00045301582, w: 0.99999696}
+      scale: {x: 0.9999998, y: 1, z: 1}
+    - name: Head_Bn
+      parentName: Neck_Bn
+      position: {x: -0, y: 0.0023894436, z: 0.0002982472}
+      rotation: {x: 0.00000011944212, y: -0.0000001193257, z: 5.9469585e-10, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 0.9999998}
+    - name: Head_Lightning
+      parentName: Head_Bn
+      position: {x: -0, y: 0.000264, z: 0}
+      rotation: {x: 0.22804798, y: 1.5001e-10, z: -0.000000054734368, w: 0.9736499}
+      scale: {x: 0.424, y: 0.49819997, z: 0.5512}
+    - name: Lightning
+      parentName: Head_Lightning
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: EyeGlow_Grp
+      parentName: Head_Bn
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L_Eye_Glow
+      parentName: EyeGlow_Grp
+      position: {x: -0.000462, y: 0.000954, z: 0.0012259999}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R_Eye_Glow
+      parentName: EyeGlow_Grp
+      position: {x: 0.0004614347, y: 0.000954001, z: 0.0012260007}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: EyeGlow_PointLight
+      parentName: EyeGlow_Grp
+      position: {x: -0, y: 0.001148, z: 0.001514}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: EyeGlow_Collider
+      parentName: EyeGlow_Grp
+      position: {x: -0, y: 0.0002, z: 0.001702}
+      rotation: {x: -0, y: 0, z: 0.7071068, w: 0.7071068}
+      scale: {x: 0.15144408, y: 0.16245387, z: 0.15144405}
+    - name: Brain_Lightning
+      parentName: Head_Bn
+      position: {x: -0, y: 0.0015049999, z: -0.000177}
+      rotation: {x: -0.036944717, y: -2.8509822e-10, z: 0.000000008451942, w: 0.99931735}
+      scale: {x: 0.20985278, y: 0.18056525, z: 0.21003686}
+    - name: Lightning
+      parentName: Brain_Lightning
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Jaw_Bn
+      parentName: Head_Bn
+      position: {x: 8.731149e-12, y: -0.00021929269, z: -0.00066847366}
+      rotation: {x: 0.8703907, y: -0.00000005809426, z: -0.0000003146144, w: 0.49236158}
+      scale: {x: 0.99999976, y: 0.9999994, z: 0.9999996}
+    - name: L_Ear_Bn
+      parentName: Head_Bn
+      position: {x: -0.00096651993, y: 0.0015227237, z: -0.00016451193}
+      rotation: {x: 0.000000027613428, y: -0.00000008071846, z: 0.5688218, w: 0.82246083}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: R_Ear_Bn
+      parentName: Head_Bn
+      position: {x: 0.00096652017, y: 0.0015227238, z: -0.00016451234}
+      rotation: {x: -0.00000008601779, y: 0.00000024155145, z: -0.56882185, w: 0.82246083}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: R_Eye_Bn
+      parentName: Head_Bn
+      position: {x: 0.00045604992, y: 0.000953109, z: 0.00093808345}
+      rotation: {x: 0.70710677, y: 0.0000003233054, z: 0.00000011551019, w: 0.7071068}
+      scale: {x: 0.9999999, y: 1, z: 1.0000001}
+    - name: L_Eye_Bn
+      parentName: Head_Bn
+      position: {x: -0.0004560493, y: 0.0009531085, z: 0.00093808357}
+      rotation: {x: 0.70710677, y: -0.000000117966884, z: -0.00000032683886, w: 0.7071068}
+      scale: {x: 0.9999998, y: 1, z: 1.0000001}
+    - name: Head_Hatch_Bn
+      parentName: Head_Bn
+      position: {x: -1.5366822e-10, y: 0.0016021633, z: -0.001257819}
+      rotation: {x: -0.00000020861626, y: 0.0000001193257, z: -0.000000002583409, w: 1}
+      scale: {x: 0.9999998, y: 0.99999994, z: 0.9999997}
+    - name: Hat_Bn
+      parentName: Head_Hatch_Bn
+      position: {x: -0.000043810072, y: 0.00077076216, z: 0.00088930933}
+      rotation: {x: 0.000000089174144, y: 0.0000000014551913, z: 0.0000000058756764, w: 1}
+      scale: {x: 1.0000004, y: 0.9999999, z: 0.99999994}
+    - name: Tie_Bn
+      parentName: Spine_Bn
+      position: {x: -0.0000017348577, y: 0.0047784075, z: 0.0018488542}
+      rotation: {x: 0.39282182, y: -0.0006833035, z: -0.00020225064, w: 0.9196143}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: R_Clavicle_Bn
+      parentName: Spine_Bn
+      position: {x: -3.4924596e-12, y: 0.0044541755, z: 1.4517354e-10}
+      rotation: {x: -0.03359759, y: -0.03502823, z: -0.74260676, w: 0.66796666}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1}
+    - name: R_Arm_01_Bn
+      parentName: R_Clavicle_Bn
+      position: {x: -4.656613e-10, y: 0.0026717465, z: -1.7695129e-10}
+      rotation: {x: -0.0006408151, y: 0.05092665, z: 0.052298814, w: 0.9973319}
+      scale: {x: 1.0000004, y: 0.99999994, z: 1.0000002}
+    - name: R_Arm_02_Bn
+      parentName: R_Arm_01_Bn
+      position: {x: -0.000000002188608, y: 0.0024764466, z: -1.862645e-10}
+      rotation: {x: 0.00287855, y: -0.004379425, z: 0.0006894238, w: 0.9999861}
+      scale: {x: 1.0000005, y: 1.0000002, z: 1.0000006}
+    - name: R_Arm_03_Bn
+      parentName: R_Arm_02_Bn
+      position: {x: -6.1467287e-10, y: 0.0026457983, z: 1.11758706e-10}
+      rotation: {x: -0.00284828, y: 0.0043792776, z: -0.0006895392, w: 0.9999862}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999976}
+    - name: R_ThumbA_Bn
+      parentName: R_Arm_03_Bn
+      position: {x: 0.00016420888, y: 0.00063132157, z: 0.0005826191}
+      rotation: {x: 0.4721799, y: 0.05940996, z: 0.019502781, w: 0.87928176}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000006}
+    - name: R_ThumbB_Bn
+      parentName: R_ThumbA_Bn
+      position: {x: 3.1664968e-10, y: 0.0007691048, z: -1.4901161e-10}
+      rotation: {x: 0.0012582539, y: 0.023182018, z: -0.03657096, w: 0.9990614}
+      scale: {x: 0.9999999, y: 1.0000008, z: 1.0000005}
+    - name: R_ThumbC_Bn
+      parentName: R_ThumbB_Bn
+      position: {x: 7.4505804e-11, y: 0.0004527828, z: 7.636845e-10}
+      rotation: {x: 0.0000009802168, y: 0.006977435, z: -0.0000012414272, w: 0.9999757}
+      scale: {x: 1.0000005, y: 1, z: 1.0000004}
+    - name: R_IndexA_Bn
+      parentName: R_Arm_03_Bn
+      position: {x: 0.000056717952, y: 0.0015110908, z: 0.0005106359}
+      rotation: {x: 0.01077081, y: 0.0091855675, z: -0.0060923407, w: 0.9998813}
+      scale: {x: 1.0000005, y: 1.0000005, z: 1.0000005}
+    - name: R_IndexB_Bn
+      parentName: R_IndexA_Bn
+      position: {x: 2.9802322e-10, y: 0.0007410015, z: -4.656613e-10}
+      rotation: {x: -0.001525146, y: -0.0040411223, z: -0.038014982, w: 0.9992678}
+      scale: {x: 0.99999964, y: 0.9999998, z: 1.0000004}
+    - name: R_IndexC_Bn
+      parentName: R_IndexB_Bn
+      position: {x: 7.0780515e-10, y: 0.00059313397, z: -1.4901161e-10}
+      rotation: {x: 0.0045546163, y: 0.0018264791, z: -0.0261765, w: 0.99964535}
+      scale: {x: 1.0000001, y: 1.0000007, z: 1.0000002}
+    - name: R_MiddleA_Bn
+      parentName: R_Arm_03_Bn
+      position: {x: -0.000019846317, y: 0.0014683201, z: 0.00007360831}
+      rotation: {x: 0.011813805, y: 0.014878467, z: -0.049797606, w: 0.99857867}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000005}
+    - name: R_MiddleB_Bn
+      parentName: R_MiddleA_Bn
+      position: {x: -0.0000000010058283, y: 0.0007677486, z: 1.4901161e-10}
+      rotation: {x: 0.0010292993, y: 0.0062206774, z: -0.041329473, w: 0.9991257}
+      scale: {x: 1.0000001, y: 1.0000005, z: 1.0000004}
+    - name: R_MiddleC_Bn
+      parentName: R_MiddleB_Bn
+      position: {x: -0.0000000011362136, y: 0.00068020663, z: -1.4901161e-10}
+      rotation: {x: 0.00213182, y: -0.014883891, z: -0.054592717, w: 0.99839556}
+      scale: {x: 1.0000008, y: 1.000001, z: 1.0000002}
+    - name: R_RingA_Bn
+      parentName: R_Arm_03_Bn
+      position: {x: -0.0000062559543, y: 0.0014174223, z: -0.00034600965}
+      rotation: {x: 0.0007028766, y: -0.002734809, z: -0.0376067, w: 0.99928874}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1}
+    - name: R_RingB_Bn
+      parentName: R_RingA_Bn
+      position: {x: -5.2154064e-10, y: 0.0007723001, z: 2.8871e-10}
+      rotation: {x: 0.0059641204, y: 0.0040762364, z: -0.040032297, w: 0.9991723}
+      scale: {x: 1, y: 1.0000004, z: 1.0000002}
+    - name: R_RingC_Bn
+      parentName: R_RingB_Bn
+      position: {x: -2.2351741e-10, y: 0.0006609053, z: 2.6077032e-10}
+      rotation: {x: -0.0014844573, y: 0.0113246245, z: -0.058791786, w: 0.998205}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000001}
+    - name: R_PinkyA_Bn
+      parentName: R_Arm_03_Bn
+      position: {x: 0.00008088743, y: 0.0013912647, z: -0.0007584433}
+      rotation: {x: -0.0072409557, y: -0.009340167, z: -0.009340445, w: 0.9998866}
+      scale: {x: 1.0000001, y: 1.0000005, z: 1.0000002}
+    - name: R_PinkyB_Bn
+      parentName: R_PinkyA_Bn
+      position: {x: -0, y: 0.0007660459, z: 0.0000000032782554}
+      rotation: {x: 0.010852915, y: 0.004635622, z: -0.037187457, w: 0.99923867}
+      scale: {x: 1.0000011, y: 1.0000007, z: 1.0000001}
+    - name: R_PinkyC_Bn
+      parentName: R_PinkyB_Bn
+      position: {x: 4.4703483e-10, y: 0.00057394535, z: 4.4703483e-10}
+      rotation: {x: 0.0001647211, y: -0.007956147, z: -0.057503667, w: 0.99831367}
+      scale: {x: 0.9999995, y: 1.0000001, z: 0.9999998}
+    - name: L_Clavicle_Bn
+      parentName: Spine_Bn
+      position: {x: -3.4924596e-12, y: 0.0044541755, z: 1.4517354e-10}
+      rotation: {x: -0.005170911, y: 0.007998006, z: 0.7427402, w: 0.66951203}
+      scale: {x: 1.0000002, y: 0.9999998, z: 1}
+    - name: L_Arm_01_Bn
+      parentName: L_Clavicle_Bn
+      position: {x: 9.778887e-10, y: 0.0026717465, z: 9.313225e-11}
+      rotation: {x: -0.0026974317, y: -0.011659494, z: -0.052233256, w: 0.99856323}
+      scale: {x: 0.99999964, y: 0.99999994, z: 0.99999994}
+    - name: L_Arm_02_Bn
+      parentName: L_Arm_01_Bn
+      position: {x: 1.4901161e-10, y: 0.002476447, z: -1.862645e-10}
+      rotation: {x: 0.0028785837, y: 0.0043793917, z: -0.00068934663, w: 0.9999861}
+      scale: {x: 1.0000002, y: 1, z: 1.0000002}
+    - name: L_Arm_03_Bn
+      parentName: L_Arm_02_Bn
+      position: {x: 4.2840836e-10, y: 0.0026457992, z: 7.4505804e-11}
+      rotation: {x: -0.0028483728, y: -0.0043792794, z: 0.00068947655, w: 0.9999862}
+      scale: {x: 0.9999998, y: 1, z: 1.0000002}
+    - name: L_ThumbA_Bn
+      parentName: L_Arm_03_Bn
+      position: {x: -0.00016420943, y: 0.00063132175, z: 0.0005826189}
+      rotation: {x: 0.47217995, y: -0.059409946, z: -0.019502271, w: 0.87928176}
+      scale: {x: 1.0000005, y: 0.99999994, z: 1}
+    - name: L_ThumbB_Bn
+      parentName: L_ThumbA_Bn
+      position: {x: -5.2619725e-10, y: 0.00076910376, z: 1.8626451e-11}
+      rotation: {x: 0.0012584921, y: -0.023182051, z: 0.036570966, w: 0.9990614}
+      scale: {x: 0.9999998, y: 1.0000006, z: 1.0000007}
+    - name: L_ThumbC_Bn
+      parentName: L_ThumbB_Bn
+      position: {x: -7.4505804e-11, y: 0.00045278206, z: 5.2154064e-10}
+      rotation: {x: 0.0000007107155, y: -0.0069773654, z: 0.000001077209, w: 0.99997574}
+      scale: {x: 1.0000007, y: 0.9999998, z: 1.0000001}
+    - name: L_IndexA_Bn
+      parentName: L_Arm_03_Bn
+      position: {x: -0.00005671976, y: 0.0015111208, z: 0.00051063567}
+      rotation: {x: 0.01077123, y: -0.009185262, z: 0.006092613, w: 0.99988127}
+      scale: {x: 1, y: 0.9999998, z: 0.9999996}
+    - name: L_IndexB_Bn
+      parentName: L_IndexA_Bn
+      position: {x: 3.72529e-10, y: 0.00074097305, z: 1.4901161e-10}
+      rotation: {x: -0.0015240305, y: 0.00404099, z: 0.038016193, w: 0.9992679}
+      scale: {x: 1, y: 1.0000004, z: 1.0000001}
+    - name: L_IndexC_Bn
+      parentName: L_IndexB_Bn
+      position: {x: -3.72529e-10, y: 0.0005931336, z: -7.4505804e-11}
+      rotation: {x: 0.004554571, y: -0.0018265783, z: 0.026176516, w: 0.99964535}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+    - name: L_MiddleA_Bn
+      parentName: L_Arm_03_Bn
+      position: {x: 0.000019846837, y: 0.0014683199, z: 0.00007360816}
+      rotation: {x: 0.011813838, y: -0.014878502, z: 0.04979763, w: 0.9985786}
+      scale: {x: 1.0000004, y: 0.99999994, z: 0.9999998}
+    - name: L_MiddleB_Bn
+      parentName: L_MiddleA_Bn
+      position: {x: -2.9802322e-10, y: 0.0007677492, z: 5.2154064e-10}
+      rotation: {x: 0.0010293478, y: -0.006220711, z: 0.041331347, w: 0.99912566}
+      scale: {x: 0.99999976, y: 1.0000006, z: 1.0000005}
+    - name: L_MiddleC_Bn
+      parentName: L_MiddleB_Bn
+      position: {x: -7.8231094e-10, y: 0.00068020757, z: -8.9406965e-10}
+      rotation: {x: 0.00213177, y: 0.014883911, z: 0.05459281, w: 0.9983955}
+      scale: {x: 0.9999999, y: 0.99999946, z: 0.99999934}
+    - name: L_RingA_Bn
+      parentName: L_Arm_03_Bn
+      position: {x: 0.0000062546505, y: 0.0014174223, z: -0.00034600988}
+      rotation: {x: 0.0007030107, y: 0.0027348616, z: 0.037606735, w: 0.99928874}
+      scale: {x: 1.0000004, y: 0.9999997, z: 0.9999997}
+    - name: L_RingB_Bn
+      parentName: L_RingA_Bn
+      position: {x: 2.9802322e-10, y: 0.00077230006, z: 1.4901161e-10}
+      rotation: {x: 0.005964138, y: -0.0040762397, z: 0.040031858, w: 0.9991723}
+      scale: {x: 0.99999994, y: 1.0000007, z: 1.0000004}
+    - name: L_RingC_Bn
+      parentName: L_RingB_Bn
+      position: {x: -2.2351741e-10, y: 0.00066090573, z: 5.9604643e-10}
+      rotation: {x: -0.0014845117, y: -0.011324612, z: 0.058791876, w: 0.99820495}
+      scale: {x: 1.0000001, y: 0.9999995, z: 0.9999999}
+    - name: L_PinkyA_Bn
+      parentName: L_Arm_03_Bn
+      position: {x: -0.00008091992, y: 0.0013912679, z: -0.0007584436}
+      rotation: {x: -0.007240358, y: 0.009319636, z: 0.00931967, w: 0.99988693}
+      scale: {x: 1.0000005, y: 1.0000001, z: 0.99999964}
+    - name: L_PinkyB_Bn
+      parentName: L_PinkyA_Bn
+      position: {x: -3.72529e-10, y: 0.00076604215, z: 0.0000000030640512}
+      rotation: {x: 0.0108525865, y: -0.0046147425, z: 0.037186652, w: 0.9992387}
+      scale: {x: 0.99999964, y: 0.9999999, z: 1}
+    - name: L_PinkyC_Bn
+      parentName: L_PinkyB_Bn
+      position: {x: -7.4505804e-11, y: 0.00057394506, z: -6.705522e-10}
+      rotation: {x: 0.00016462053, y: 0.007956269, z: 0.057503447, w: 0.99831367}
+      scale: {x: 1.0000001, y: 1.0000002, z: 0.9999998}
+    - name: R_Ankle_IK_Target_Bn
+      parentName: Root_Bn
+      position: {x: 0.0022666252, y: 0.0018712538, z: 0.00046972203}
+      rotation: {x: 0.00000004733289, y: 0.7071068, z: -0.7071068, w: -0.000000063796485}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: R_Leg_03_Bn
+      parentName: R_Ankle_IK_Target_Bn
+      position: {x: -0.000000021793527, y: 0.000000049695373, z: 0.00000013692305}
+      rotation: {x: -0.96918964, y: 0.00000007671769, z: 0.0028398747, w: -0.24629924}
+      scale: {x: 1.0000002, y: 1.0000007, z: 1.0000005}
+    - name: R_ToesC_Bn
+      parentName: R_Leg_03_Bn
+      position: {x: 0.000803629, y: 0.002377547, z: -0.0000044241533}
+      rotation: {x: 0.24493004, y: 0.0028115632, z: -0.0000032240127, w: 0.96953666}
+      scale: {x: 1.0000002, y: 0.99999976, z: 1.0000005}
+    - name: R_ToesB_Bn
+      parentName: R_Leg_03_Bn
+      position: {x: -5.937181e-11, y: 0.002376423, z: -1.3737007e-10}
+      rotation: {x: 0.24493004, y: 0.0028398721, z: 0.000003910552, w: 0.9695366}
+      scale: {x: 1, y: 0.9999997, z: 1.0000001}
+    - name: R_ToesA_Bn
+      parentName: R_Leg_03_Bn
+      position: {x: -0.00084052695, y: 0.0023752472, z: 0.000004627004}
+      rotation: {x: 0.24493004, y: 0.0028115632, z: -0.0000032240127, w: 0.96953666}
+      scale: {x: 1.0000002, y: 0.99999976, z: 1.0000005}
+    - name: R_Ankle_IK_Pole_Bn
+      parentName: R_Ankle_IK_Target_Bn
+      position: {x: 4.8874527e-10, y: -0.0030610894, z: -0.0033825391}
+      rotation: {x: -1, y: -0.000000005820755, z: -0.00000008149072, w: 0}
+      scale: {x: 1.0000005, y: 1, z: 1.0000001}
+    - name: L_Ankle_IK_Target_Bn
+      parentName: Root_Bn
+      position: {x: -0.001714499, y: 0.0013715398, z: -0.002119861}
+      rotation: {x: -0.000000028689664, y: 0.7071068, z: -0.7071068, w: 0.00000007808049}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+    - name: L_Leg_03_Bn
+      parentName: L_Ankle_IK_Target_Bn
+      position: {x: 0.00000000599338, y: 0.000000005719757, z: 0.000000040490843}
+      rotation: {x: -0.96918976, y: -0.00000007322523, z: -0.0028398654, w: -0.24629915}
+      scale: {x: 1.0000008, y: 1.0000005, z: 1.0000008}
+    - name: L_ToesA_Bn
+      parentName: L_Leg_03_Bn
+      position: {x: 0.0008405264, y: 0.0023752472, z: 0.000004627127}
+      rotation: {x: 0.24492994, y: -0.0028115613, z: 0.0000032727091, w: 0.9695368}
+      scale: {x: 0.99999964, y: 0.99999946, z: 0.9999998}
+    - name: L_ToesB_Bn
+      parentName: L_Leg_03_Bn
+      position: {x: -1.391163e-10, y: 0.0023764228, z: 1.3969838e-11}
+      rotation: {x: 0.24492994, y: -0.0028398745, z: -0.0000038931003, w: 0.9695366}
+      scale: {x: 0.9999998, y: 0.9999997, z: 0.99999994}
+    - name: L_ToesC_Bn
+      parentName: L_Leg_03_Bn
+      position: {x: -0.0008036292, y: 0.0023775469, z: -0.000004423968}
+      rotation: {x: 0.24492994, y: -0.0028115613, z: 0.0000032727091, w: 0.9695368}
+      scale: {x: 0.99999964, y: 0.99999946, z: 0.9999998}
+    - name: L_Ankle_IK_Pole_Bn
+      parentName: L_Ankle_IK_Target_Bn
+      position: {x: -6.7931705e-10, y: -0.0030610892, z: -0.0033825387}
+      rotation: {x: -1, y: 0.00000003492459, z: 0.000000075497894, w: 0}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000002}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

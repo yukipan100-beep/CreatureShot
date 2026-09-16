@@ -1,0 +1,86 @@
+using System.Collections.Generic;
+using System.IO;
+using UnityEngine;
+
+public class PhotoManager : MonoBehaviour
+{
+    public static PhotoManager photoInstance;
+
+    [SerializeField] string photoFolderPath = "C:\\Users\\yukip\\AppData\\LocalLow\\DefaultCompany\\photoShot";
+
+    int photoNumber = 0;
+
+    private void Awake()
+    {
+        if (photoInstance == null)
+        {
+            photoInstance = this;
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+
+        DontDestroyOnLoad(gameObject);
+    }
+
+    public void SavePhoto(Texture2D texture) //フォルダーに画像を保存
+    {
+        string folderPath = Path.Combine(Application.persistentDataPath, "Photos");
+
+        //フォルダーがなければ作成
+        Directory.CreateDirectory(folderPath);
+
+        photoNumber = 0;
+
+        while (File.Exists(Path.Combine(folderPath, $"Photo{photoNumber}.png")))
+        {
+            photoNumber++;
+        }
+
+        string path = Path.Combine(folderPath, $"Photo{photoNumber}.png");
+
+        byte[] bytes = texture.EncodeToPNG();
+
+        File.WriteAllBytes(path, bytes);
+
+        Debug.Log("写真を保存しました");
+        Debug.Log("保存場所：" + path);
+    }
+
+    public List<Sprite> ReadTexture()　//PNG画像をSpriteに変換
+    {
+        List<Sprite> sprites = new List<Sprite>();
+
+        string folderPath = Path.Combine(Application.persistentDataPath, "Photos");
+
+        //写真がない場合
+        if (!Directory.Exists(folderPath))
+        {
+            Debug.Log("写真がありません");
+            return sprites;
+        }
+
+        //フォルダー内のPNGをすべて取得
+        string[] files = Directory.GetFiles(folderPath, "*.png");
+
+        foreach (string path in files)
+        {
+            //PNGファイルを読み込む
+            byte[] bytes = File.ReadAllBytes(path);
+
+            Texture2D texture = new Texture2D(2, 2);
+            //PNGをTexture2Dに変換
+            texture.LoadImage(bytes);
+
+            //Texture2DをSpriteに変換
+            Sprite sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height),
+                new Vector2(0.5f, 0.5f));
+
+            sprites.Add(sprite);
+        }
+
+        Debug.Log("読み込んだ写真" + sprites.Count);
+        return sprites;
+    }
+}
