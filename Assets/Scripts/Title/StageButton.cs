@@ -63,7 +63,10 @@ public class StageButton : MonoBehaviour, IPointerClickHandler,IPointerEnterHand
     {
         arrowImage.enabled = true;
 
-        titleUIManager.ShowStageImage(stageSprite);
+        if (stageSprite != null)
+        {
+            titleUIManager.ShowStageImage(stageSprite);
+        }
 
         rect.DOAnchorPosX(endPos, moveDuration).SetEase(Ease.OutCirc).SetLink(gameObject);
     }
