@@ -39,12 +39,12 @@ public class StageButton : MonoBehaviour, IPointerClickHandler,IPointerEnterHand
         arrowImage.enabled = false;
     }
 
-
     public void OnPointerClick(PointerEventData eventData)
     {
         if (hasClick) return;
-        
-        audioManager.PlaySE(SeType.Button);
+        if (string.IsNullOrEmpty(sceneName)) return;
+
+            audioManager.PlaySE(SeType.Button);
     
         hasClick = true;
 
