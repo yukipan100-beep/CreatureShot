@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
@@ -64,6 +65,18 @@ public class PhotoManager : MonoBehaviour
         //フォルダー内のPNGをすべて取得
         string[] files = Directory.GetFiles(folderPath, "*.png");
 
+        //1,2,3の順で並べる
+        Array.Sort(files, (a, b) =>
+        {
+            int numberA = GetPhotoNumber(a);
+            int numberB = GetPhotoNumber(b);
+
+            return numberA.CompareTo(numberB);
+        });
+
+        //中身を反転
+        Array.Reverse(files);
+
         foreach (string path in files)
         {
             //PNGファイルを読み込む
@@ -82,5 +95,16 @@ public class PhotoManager : MonoBehaviour
 
         Debug.Log("読み込んだ写真" + sprites.Count);
         return sprites;
+    }
+
+    int GetPhotoNumber(string path) //保存した画像の番号取得
+    {
+        //指定した拡張子なしのパス文字列を代入
+        string fileName = Path.GetFileNameWithoutExtension(path);
+
+        //"Photo"を取り除く
+        string numberText = fileName.Replace("Photo", "");
+
+        return int.Parse(numberText);
     }
 }

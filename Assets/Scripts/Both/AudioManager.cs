@@ -64,9 +64,16 @@ public class AudioManager : MonoBehaviour
         if(bgmFrameButton == null) return;
         if(seFrameButton == null) return;
 
-        audioInstance = this;
+        if(audioInstance == null)
+        {
+            audioInstance = this;
+        }
+        else
+        {
+            Destroy(audioInstance);
+        }
 
-        seDictionary = new Dictionary<SeType, AudioClip>();
+            seDictionary = new Dictionary<SeType, AudioClip>();
 
         bgmFrameButton.onClick.AddListener(() => { ChangeBGMImage(); });
         seFrameButton.onClick.AddListener(() => { ChangeSEImage(); });
