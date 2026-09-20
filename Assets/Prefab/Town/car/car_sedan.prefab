@@ -98,6 +98,7 @@ GameObject:
   - component: {fileID: 5615047063965094119}
   - component: {fileID: 1626910263375660219}
   - component: {fileID: 4867995486316270826}
+  - component: {fileID: 4157245104066253266}
   m_Layer: 0
   m_Name: car_sedan
   m_TagString: Untagged
@@ -198,6 +199,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.41896096, y: 0.33772135, z: 0.9380732}
   m_Center: {x: -0.000004924835, y: 0.13886064, z: -0.0032984621}
+--- !u!114 &4157245104066253266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1076735720760356522}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 447346b8942c0424ba3179c62ca342f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speed: 8
+  moveLimit: 5
 --- !u!1 &1444084382733730070
 GameObject:
   m_ObjectHideFlags: 0

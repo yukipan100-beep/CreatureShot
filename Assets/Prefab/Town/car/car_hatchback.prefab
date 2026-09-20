@@ -356,6 +356,7 @@ GameObject:
   - component: {fileID: 4959833005136042628}
   - component: {fileID: 5828781208218846216}
   - component: {fileID: 5016853739127491341}
+  - component: {fileID: -7007374908867260638}
   m_Layer: 0
   m_Name: car_hatchback
   m_TagString: Untagged
@@ -456,3 +457,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.41896096, y: 0.33772135, z: 0.8060731}
   m_Center: {x: -0.000004924835, y: 0.13886064, z: 0.007701518}
+--- !u!114 &-7007374908867260638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8471447624298916786}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 447346b8942c0424ba3179c62ca342f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speed: 8
+  moveLimit: 5

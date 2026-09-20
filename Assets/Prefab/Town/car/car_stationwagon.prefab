@@ -270,6 +270,7 @@ GameObject:
   - component: {fileID: 1366574408254423760}
   - component: {fileID: 8205119467876293986}
   - component: {fileID: 6927570958910952302}
+  - component: {fileID: 3686937801609760609}
   m_Layer: 0
   m_Name: car_stationwagon
   m_TagString: Untagged
@@ -370,6 +371,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.41896096, y: 0.33772135, z: 0.9380732}
   m_Center: {x: -0.000004924835, y: 0.13886064, z: -0.0032984621}
+--- !u!114 &3686937801609760609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5332098981452070894}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 447346b8942c0424ba3179c62ca342f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speed: 8
+  moveLimit: 5
 --- !u!1 &6689079051041950524
 GameObject:
   m_ObjectHideFlags: 0

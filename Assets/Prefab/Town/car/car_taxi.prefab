@@ -98,6 +98,7 @@ GameObject:
   - component: {fileID: 681628079581533694}
   - component: {fileID: 2202311066914713031}
   - component: {fileID: 371350548918330382}
+  - component: {fileID: 3290334789548695526}
   m_Layer: 0
   m_Name: car_taxi
   m_TagString: Untagged
@@ -198,6 +199,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.41896096, y: 0.4034289, z: 0.9380732}
   m_Center: {x: -0.000004924835, y: 0.17171443, z: -0.0032984621}
+--- !u!114 &3290334789548695526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 512167300607601354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 447346b8942c0424ba3179c62ca342f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speed: 8
+  moveLimit: 5
 --- !u!1 &1730569512645074262
 GameObject:
   m_ObjectHideFlags: 0
