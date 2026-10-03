@@ -7,6 +7,7 @@ using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.UI;
 using DG.Tweening;
+using System.Threading.Tasks;
 
 public class PhotoCamera : MonoBehaviour
 {
@@ -17,6 +18,9 @@ public class PhotoCamera : MonoBehaviour
     [SerializeField] CinemachineSplineDolly splineDolly;
 
     [SerializeField] RectTransform frameRect; //撮影範囲
+
+    [Header("ゲーム開始(カメラが動く)までの遅延時間"),Range(0,3)]
+    [SerializeField] float startDelay = 2;
 
     [Header("Ray設定")]
     [SerializeField] float defaultRayDistance = 12;
@@ -68,6 +72,7 @@ public class PhotoCamera : MonoBehaviour
     GameUIManager gameUIManager;
     public event Action<int, int> gameFinish;
     bool isEnd = false;
+    bool isStart = false;   
 
     //何回シャッターを押したか
     int shotNum = 0;
@@ -85,7 +90,6 @@ public class PhotoCamera : MonoBehaviour
     Character rayCharacter;
     CinemachineInputAxisController inputController;
     UIController_Overlay uIController_Overlay;
-
     AudioManager audioManager;
 
     private void Awake()
@@ -93,7 +97,7 @@ public class PhotoCamera : MonoBehaviour
         photoManager = FindFirstObjectByType<PhotoManager>();
     }
 
-    void Start()
+    async void Start()
     {
         Cursor.visible = false;
         Cursor.lockState = CursorLockMode.Locked;
@@ -112,10 +116,14 @@ public class PhotoCamera : MonoBehaviour
         Color color = zoomInFrameImage.color;
         color.a = 0;
         zoomInFrameImage.color = color;
+
+        await UniTask.Delay(TimeSpan.FromSeconds(startDelay)); 
+        isStart = true;
     }
 
     void Update()
     {
+        if(!isStart) return;
         if (isEnd) return;
 
         CameraTarget();
