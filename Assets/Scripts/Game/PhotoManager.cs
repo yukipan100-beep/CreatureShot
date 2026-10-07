@@ -8,11 +8,14 @@ public class PhotoManager : MonoBehaviour
     public static PhotoManager photoInstance;
 
     [SerializeField] string photoFolderPath = "C:\\Users\\yukip\\AppData\\LocalLow\\DefaultCompany\\photoShot";
-
     int photoNumber = 0;
+
+    const string saveLocation = "Photos"; //撮った写真の保存場所 
 
     private void Awake()
     {
+        const string key = "PhotoInitialized";
+
         if (photoInstance == null)
         {
             photoInstance = this;
@@ -23,11 +26,20 @@ public class PhotoManager : MonoBehaviour
         }
 
         DontDestroyOnLoad(gameObject);
+
+        //初回起動時ならアルバムの写真をすべて削除（他の人が遊んだとき、自分が撮った写真が残らないように）
+        if(!PlayerPrefs.HasKey(key))
+        {
+            DeletePhoto();
+
+            PlayerPrefs.SetInt(key, 1);
+            PlayerPrefs.Save();
+        }
     }
 
     public void SavePhoto(Texture2D texture) //フォルダーに画像を保存
     {
-        string folderPath = Path.Combine(Application.persistentDataPath, "Photos");
+        string folderPath = Path.Combine(Application.persistentDataPath, saveLocation);
 
         //フォルダーがなければ作成
         Directory.CreateDirectory(folderPath);
@@ -53,7 +65,7 @@ public class PhotoManager : MonoBehaviour
     {
         List<Sprite> sprites = new List<Sprite>();
 
-        string folderPath = Path.Combine(Application.persistentDataPath, "Photos");
+        string folderPath = Path.Combine(Application.persistentDataPath, saveLocation);
 
         //写真がない場合
         if (!Directory.Exists(folderPath))
@@ -106,5 +118,15 @@ public class PhotoManager : MonoBehaviour
         string numberText = fileName.Replace("Photo", "");
 
         return int.Parse(numberText);
+    }
+
+    void DeletePhoto() //アルバムの写真を削除
+    {
+        string folderPath = Path.Combine(Application.persistentDataPath, saveLocation);
+
+        if(Directory.Exists(folderPath))
+        { 
+            Directory.Delete(folderPath, true);
+        }
     }
 }
