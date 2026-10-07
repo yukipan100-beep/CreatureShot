@@ -58,6 +58,8 @@ public class GameUIManager : MonoBehaviour
     [Header("リザルト")]
     [SerializeField] Text playerScoreText;
     [SerializeField] Text totalScoreText;
+    [SerializeField] Button titleButton;
+    [SerializeField] Outline outLine;
 
     //進行度の画像
     [SerializeField] Image progressFillImage;
@@ -104,6 +106,7 @@ public class GameUIManager : MonoBehaviour
         addScoreRect.anchoredPosition = addScoreStartPosY;
 
         addScoreText.enabled = false;
+        outLine.enabled = false;
 
         //シーン上にあるすべてのCharacterコンポーネントを取得
         Character[] characters = FindObjectsByType<Character>(FindObjectsSortMode.None);
@@ -268,5 +271,16 @@ public class GameUIManager : MonoBehaviour
         finishSeq.Append(niceShotNumText.DOCounter(0, niceNum, textDuration, true));
         finishSeq.Append(bestShotNumText.DOCounter(0, bestNum, textDuration, true));
         finishSeq.Append(playerScoreText.DOCounter(0, score, textDuration, true));
+    }
+
+    public void ClickTitleButton() //タイトルボタンにアタッチ
+    {
+        titleButton.interactable = false;
+        LoadManager.loadInstance.FadeOutSceneChange("TitleScene");
+    }
+
+    public void TitleButtonOutLineVisible(bool isvisible)
+    {
+        outLine.enabled = isvisible;
     }
 }

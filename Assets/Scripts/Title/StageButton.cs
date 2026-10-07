@@ -44,7 +44,10 @@ public class StageButton : MonoBehaviour, IPointerClickHandler,IPointerEnterHand
         if (hasClick) return;
         if (string.IsNullOrEmpty(sceneName)) return;
 
-            audioManager.PlaySE(SeType.Button);
+        Cursor.visible = false;
+        Cursor.lockState = CursorLockMode.Locked;
+
+        audioManager.PlaySE(SeType.Button);
     
         hasClick = true;
 
