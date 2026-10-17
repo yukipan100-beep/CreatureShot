@@ -592,6 +592,8 @@ MonoBehaviour:
   arrowImage: {fileID: 1120399554}
   endPos: 95
   moveDuration: 0.3
+  rulesText: {fileID: 0}
+  rules: 
 --- !u!1 &91079088
 GameObject:
   m_ObjectHideFlags: 0
@@ -1337,6 +1339,8 @@ MonoBehaviour:
   arrowImage: {fileID: 760033039}
   endPos: 95
   moveDuration: 0.3
+  rulesText: {fileID: 0}
+  rules: 
 --- !u!1 &223454204
 GameObject:
   m_ObjectHideFlags: 0
@@ -1670,6 +1674,8 @@ MonoBehaviour:
   arrowImage: {fileID: 1970552680}
   endPos: 95
   moveDuration: 0.3
+  rulesText: {fileID: 1580175503}
+  rules: "\u5E83\u5927\u306A\u81EA\u7136\u306E\u4E2D\u306B\u3044\u308B\u751F\u304D\u7269\u306E\u5199\u771F\u3092\u64AE\u308D\u3046"
 --- !u!1 &244141615
 GameObject:
   m_ObjectHideFlags: 0
@@ -7721,7 +7727,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: "\u5E83\u5927\u306A\u81EA\u7136\u306E\u4E2D\u306B\u3044\u308B\u751F\u304D\u7269\u306E\u5199\u771F\u3092\u64AE\u308D\u3046"
+  m_Text: "\u753A\u4E2D\u306B\u3044\u308B\u751F\u304D\u7269\u306E\u5199\u771F\u3092\u64AE\u308D\u3046\uFF08\u521D\u5FC3\u8005\u7528\uFF09"
 --- !u!222 &1580175504
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -9865,6 +9871,8 @@ MonoBehaviour:
   arrowImage: {fileID: 1027910976}
   endPos: 95
   moveDuration: 0.3
+  rulesText: {fileID: 1580175503}
+  rules: "\u591C\u306E\u4E2D\u306B\u6F5C\u3080\u5909\u308F\u3063\u305F\u751F\u304D\u7269\u306E\u5199\u771F\u3092\u64AE\u308D\u3046"
 --- !u!114 &2059244494
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10725,6 +10733,8 @@ MonoBehaviour:
   arrowImage: {fileID: 684271285}
   endPos: 95
   moveDuration: 0.1
+  rulesText: {fileID: 1580175503}
+  rules: "\u753A\u4E2D\u306B\u3044\u308B\u751F\u304D\u7269\u306E\u5199\u771F\u3092\u64AE\u308D\u3046\uFF08\u521D\u5FC3\u8005\u7528\uFF09"
 --- !u!1001 &1079826500205953309
 PrefabInstance:
   m_ObjectHideFlags: 0

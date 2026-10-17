@@ -22,6 +22,10 @@ public class StageButton : MonoBehaviour, IPointerClickHandler,IPointerEnterHand
     [SerializeField] float endPos = 95;
     [SerializeField] float moveDuration;
 
+    [Header("ÉãÅ[Éãê‡ñæ")]
+    [SerializeField] Text rulesText;
+    [SerializeField] string rules;
+
     Tween buttonTween;
     RectTransform rect;
     LoadManager loadManager;
@@ -72,6 +76,8 @@ public class StageButton : MonoBehaviour, IPointerClickHandler,IPointerEnterHand
         }
 
         rect.DOAnchorPosX(endPos, moveDuration).SetEase(Ease.OutCirc).SetLink(gameObject);
+
+        if (rulesText != null) rulesText.text = rules;
     }
 
     public void OnPointerExit(PointerEventData eventData)
