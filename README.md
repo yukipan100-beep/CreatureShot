@@ -1,7 +1,39 @@
-・使用ツール
-Unity、Figma、ChatGPT、Gemini
+# 動物撮影ゲーム
 
-・使用アセット
-音源　AudioStock
-動物＆ステージモデル　Unity Asset Store、Sketchfab、itach.io
-プラグイン DOTween、UniTask
+## ゲーム概要
+動物たちが暮らすステージを観察し、さまざまな動物の写真を撮影する3Dゲームです。
+カメラを通して動物たちの姿や仕草を観察し、自分だけの写真アルバムを作成できます。
+
+## 操作方法
+
+| 操作 | 方法 |
+| 写真を撮影 | マウスクリック |
+| ゲーム内のUI操作 | マウスクリック |
+| その他の操作 | 実際の操作に合わせて記載 |
+
+## ゲームの流れ
+1. ステージ内を移動しながら動物を観察する
+2. 気になる動物を見つけたら写真を撮影する
+3. 撮影した写真をアルバムで確認する
+
+## 実装・工夫した点
+- CinemachineのSpline Dollyを使用し、カメラがステージ内を移動する仕組みを実装
+- 撮影した画面を画像として保存し、ゲーム内のアルバムに表示する機能を実装
+- UniTaskを使用し、撮影時の画像取得の処理を制御
+- DOTweenを使用し、UIなどのアニメーションを実装
+- AudioMixerを使用し、enumでSEの種類を定義してDictionaryで種類とAudioClipを紐付け
+
+## 使用ツール
+- Unity
+- Figma
+- ChatGPT
+- Gemini
+
+## 使用アセット・プラグイン
+### アセット
+- 音源：AudioStock
+- 動物・ステージモデル：Unity Asset Store、Sketchfab、itch.io
+
+### プラグイン
+- DOTween
+- UniTask
