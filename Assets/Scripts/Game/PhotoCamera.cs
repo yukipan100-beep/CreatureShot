@@ -1,6 +1,5 @@
 using Cysharp.Threading.Tasks;
 using System;
-using System.Collections;
 using System.Collections.Generic;
 using System.IO;
 using Unity.Cinemachine;
@@ -109,6 +108,8 @@ public class PhotoCamera : MonoBehaviour
         inputController = GetComponent<CinemachineInputAxisController>();
         audioManager = AudioManager.audioInstance;
 
+        cantShutterImage.enabled = false;
+
         coolTimeImage.fillAmount = 0;
 
         splineDolly.CameraPosition = 0f;
@@ -116,8 +117,6 @@ public class PhotoCamera : MonoBehaviour
         Color color = zoomInFrameImage.color;
         color.a = 0;
         zoomInFrameImage.color = color;
-
-        cantShutterImage.enabled = false;
 
         await UniTask.Delay(TimeSpan.FromSeconds(startDelay)); 
         isStart = true;
@@ -157,10 +156,6 @@ public class PhotoCamera : MonoBehaviour
         canShot = false;
         cantShutterImage.enabled = true;
 
-        CoolTimeAnimation();
-
-        ShotCoolTime().Forget();
-
         List<Character> characters = FindPhotoCharacter();
 
         if (characters.Count == 0)
@@ -169,8 +164,16 @@ public class PhotoCamera : MonoBehaviour
 
             gameUIManager.UpdateScore(0);
 
+            cantShutterImage.enabled = false;
+
+            canShot = true;
+
             return;
         }
+
+        //クールタイム処理
+        CoolTimeAnimation();
+        ShotCoolTime().Forget();
 
         // Rayが当たったCharacterを取得
         Character rayCharacter = null;
@@ -339,22 +342,22 @@ public class PhotoCamera : MonoBehaviour
 
     async UniTask CapturePhoto()
     {
-        List<Character> visibleCharacters = FindPhotoCharacter();
-
+        //List<Character> visibleCharacters = FindPhotoCharacter();
+        UIController_Overlay[] overlays = FindObjectsByType<UIController_Overlay>(FindObjectsSortMode.None);
         //撮影前のチェック画像の状態を保存
-        List<UIController_Overlay> overlays = new List<UIController_Overlay>();
+        //List<UIController_Overlay> overlays = new List<UIController_Overlay>();
         List<bool> checkStates = new List<bool>();
 
-        foreach (Character character in visibleCharacters)
+        foreach (UIController_Overlay character in overlays)
         {
             UIController_Overlay overlay = character.GetComponentInChildren<UIController_Overlay>();
 
             if (overlay != null)
             {
-                overlays.Add(overlay);
+                //overlays.Add(overlay);
                 checkStates.Add(overlay.IsCheckVisible());
 
-                overlay.Visible(false, true); //チェック画像
+                overlay.Visible(false, true); //チェック画像非表示
             }
         }
 
@@ -372,7 +375,7 @@ public class PhotoCamera : MonoBehaviour
         SaveTexture(texture);
 
         //Check画像を元の状態に戻す
-        for (int i = 0; i < overlays.Count; i++)
+        for (int i = 0; i < overlays.Length; i++)
         {
             overlays[i].Visible(checkStates[i], false);
         }
@@ -386,7 +389,7 @@ public class PhotoCamera : MonoBehaviour
         gameUIManager.ShowShotImage(sprite);
     }
 
-    Texture2D CaptureScreen()
+    Texture2D CaptureScreen() //指定したサイズで切り取ったTexture2Dを取得
     {
         Texture2D texture = new Texture2D(captureWidth, captureHeight, TextureFormat.RGB24, false);
 
@@ -478,7 +481,7 @@ public class PhotoCamera : MonoBehaviour
         gameFinish?.Invoke(niceShotNum, bestShotNum);
     }
 
-    private void OnDrawGizmos()
+    private void OnDrawGizmos() //EditorでRayを可視化
     {
         Gizmos.color = Color.red;
         Gizmos.DrawRay(gameObject.transform.position, transform.forward * currentRayDistance);

@@ -33,6 +33,7 @@ public class TitleUIManager : MonoBehaviour
         {
             AudioManager.audioInstance.PlaySE(SeType.Button);
             startButton.enabled = false;
+            photoAlbumOpenButton.enabled = false;
             loadManager.FadeIn_Out();
         });
 
@@ -40,6 +41,7 @@ public class TitleUIManager : MonoBehaviour
         {
             AudioManager.audioInstance.PlaySE(SeType.Button);
             PhotoAlbumVisible(true);
+            photoAlbumOpenButton.enabled = false;
 
         });
 
@@ -47,6 +49,7 @@ public class TitleUIManager : MonoBehaviour
         {
             AudioManager.audioInstance.PlaySE(SeType.Button);
             PhotoAlbumVisible(false);
+            photoAlbumOpenButton.enabled = true;
         });
 
        settingOpenButton.onClick.AddListener(() =>
@@ -100,7 +103,7 @@ public class TitleUIManager : MonoBehaviour
 
     void CloseSettingCanvas() //設定画面を閉じる
     {
-        Debug.Log("設定画面閉じる");
+        //Debug.Log("設定画面閉じる");
 
         //ぼかしエフェクトを無効化
         blurBolume.enabled = false;
