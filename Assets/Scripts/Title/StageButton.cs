@@ -77,7 +77,11 @@ public class StageButton : MonoBehaviour, IPointerClickHandler,IPointerEnterHand
 
         rect.DOAnchorPosX(endPos, moveDuration).SetEase(Ease.OutCirc).SetLink(gameObject);
 
+<<<<<<< HEAD
         if (rulesText != null) rulesText.text = rules;
+=======
+        if(rulesText != null) rulesText.text = rules;
+>>>>>>> b7f43a9 (コードの修正)
     }
 
     public void OnPointerExit(PointerEventData eventData)

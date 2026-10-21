@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PhotoManager : MonoBehaviour
 {
@@ -57,8 +58,8 @@ public class PhotoManager : MonoBehaviour
 
         File.WriteAllBytes(path, bytes);
 
-        Debug.Log("写真を保存しました");
-        Debug.Log("保存場所：" + path);
+        //Debug.Log("写真を保存しました");
+        //Debug.Log("保存場所：" + path);
     }
 
     public List<Sprite> ReadTexture()　//PNG画像をSpriteに変換

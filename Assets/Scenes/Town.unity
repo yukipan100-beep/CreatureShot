@@ -15343,6 +15343,7 @@ MonoBehaviour:
   bestShotColor: {r: 0.38039216, g: 0.92156863, b: 0.60784316, a: 1}
   shotCoolTime: 0.8
   coolTimeImage: {fileID: 30210246}
+  cantShutterImage: {fileID: 2041713679}
 --- !u!114 &1325135708
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16415,6 +16416,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 796538048}
     m_Modifications:
+    - target: {fileID: 11400000, guid: 3a5320db60c4f694f9724f4273599524, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 100092, guid: 3f8d557d5878aef44954b96159c4292a, type: 3}
       propertyPath: m_Name
       value: lb_goldFinch
@@ -17019,10 +17024,6 @@ PrefabInstance:
       propertyPath: m_Center.z
       value: -0.0000000012081431
       objectReference: {fileID: 0}
-    - target: {fileID: 11400000, guid: 3a5320db60c4f694f9724f4273599524, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 0}
     - {fileID: 8200000, guid: 3f8d557d5878aef44954b96159c4292a, type: 3}
@@ -17312,6 +17313,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1099067779}
+  - {fileID: 2041713678}
   - {fileID: 900214820}
   - {fileID: 290878430}
   - {fileID: 2131668730}
@@ -26405,6 +26407,81 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!1 &2041713677
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2041713678}
+  - component: {fileID: 2041713680}
+  - component: {fileID: 2041713679}
+  m_Layer: 5
+  m_Name: CantShuttImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2041713678
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2041713677}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1388999853}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 86, y: 87}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2041713679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2041713677}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: e02dec9b933d7444d84180c579afae4a, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 1
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &2041713680
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2041713677}
+  m_CullTransparentMesh: 1
 --- !u!1001 &2042322188
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27840,11 +27917,12 @@ SceneRoots:
   - {fileID: 330585546}
   - {fileID: 410087041}
   - {fileID: 1914988933}
+  - {fileID: 1325135704}
+  - {fileID: 1388999853}
   - {fileID: 327065092}
   - {fileID: 1266220192}
   - {fileID: 1425900514}
   - {fileID: 974066031}
-  - {fileID: 1325135704}
   - {fileID: 1410618970}
   - {fileID: 796538048}
   - {fileID: 471391054}
@@ -27855,5 +27933,4 @@ SceneRoots:
   - {fileID: 1452904554}
   - {fileID: 1492386741}
   - {fileID: 866198320}
-  - {fileID: 1388999853}
   - {fileID: 1506526494}

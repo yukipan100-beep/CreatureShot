@@ -7,7 +7,6 @@ using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.UI;
 using DG.Tweening;
-using System.Threading.Tasks;
 
 public class PhotoCamera : MonoBehaviour
 {
@@ -60,6 +59,7 @@ public class PhotoCamera : MonoBehaviour
     [Header("シャッターを切るクールタイム")]
     [SerializeField] float shotCoolTime = 0.8f;
     [SerializeField] Image coolTimeImage;
+    [SerializeField] Image cantShutterImage; 
     bool canShot = true;
 
     float currentDistance;
@@ -117,6 +117,8 @@ public class PhotoCamera : MonoBehaviour
         color.a = 0;
         zoomInFrameImage.color = color;
 
+        cantShutterImage.enabled = false;
+
         await UniTask.Delay(TimeSpan.FromSeconds(startDelay)); 
         isStart = true;
     }
@@ -129,12 +131,13 @@ public class PhotoCamera : MonoBehaviour
         CameraTarget();
         ZoomInOut();
 
-        //移動（ゲームシーンに遷移したらゴールしているバグがあったのでコードから動かす）
+        //カメラをSplineに沿って移動
         currentDistance += dollySpeed * Time.deltaTime;
         splineDolly.CameraPosition = currentDistance;
 
-        currentDistance = splineDolly.CameraPosition;        //カメラ地点
-        endDistance = splineDolly.Spline.Spline.GetLength(); //終点
+        //現在位置とSplineの終点を取得
+        currentDistance = splineDolly.CameraPosition;
+        endDistance = splineDolly.Spline.Spline.GetLength(); 
 
         //Splineの最終地点(ゲーム終了時)
         if (currentDistance >= endDistance)
@@ -152,10 +155,11 @@ public class PhotoCamera : MonoBehaviour
     void TakePhoto() //写真を取る
     {
         canShot = false;
+        cantShutterImage.enabled = true;
 
         CoolTimeAnimation();
 
-        StartCoroutine(ShotCoolTime());
+        ShotCoolTime().Forget();
 
         List<Character> characters = FindPhotoCharacter();
 
@@ -246,9 +250,11 @@ public class PhotoCamera : MonoBehaviour
         coolTimeImage.DOFillAmount(0, shotCoolTime);
     }
 
-    IEnumerator ShotCoolTime() //シャッターを切るクールタイム
+    async UniTask ShotCoolTime() //シャッターを切るクールタイム
     {
-        yield return new WaitForSeconds(shotCoolTime);
+        await UniTask.Delay(TimeSpan.FromSeconds(shotCoolTime));
+
+        cantShutterImage.enabled = false;
         canShot = true;
     }
 

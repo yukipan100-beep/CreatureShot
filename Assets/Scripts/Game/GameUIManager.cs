@@ -120,6 +120,7 @@ public class GameUIManager : MonoBehaviour
 
         //初めに総合スコアを代入しておく
         totalScoreText.text = allScorePoint.ToString();
+        Debug.Log("トータルのスコア" + totalScoreText.text);
     }
 
     private void Update()
