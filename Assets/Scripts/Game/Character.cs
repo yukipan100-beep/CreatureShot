@@ -13,8 +13,9 @@ public class Character : MonoBehaviour
 
     int bestScore;
 
-    void Start()
+    void Awake()
     {
+        //GameUIManager‚æ‚è‚àæ‚É’l‚ğ‘ã“ü(GameUIManager‚ÌtotalText‚É”½‰f‚·‚é‚½‚ß)
         normalScore = data.normalScore;
         centerScore = data.centerScore;
     }
