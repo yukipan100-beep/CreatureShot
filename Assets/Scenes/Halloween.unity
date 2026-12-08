@@ -65361,6 +65361,8 @@ MonoBehaviour:
     seClip: {fileID: 8300000, guid: 68cba6761a70c2149b657cbfb2096c66, type: 3}
   - seType: 2
     seClip: {fileID: 8300000, guid: 32bae99d3a509834d88fa7a5c05273dc, type: 3}
+  - seType: 3
+    seClip: {fileID: 8300000, guid: 2eb4a8c850501ce4eb537521fdc2e268, type: 3}
   bgmSlider: {fileID: 1803656894}
   bgmVolumeText: {fileID: 1744122181}
   seSlider: {fileID: 91517485}
